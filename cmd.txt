@@ -1,0 +1,1 @@
+python train_segmentation.py --epochs 100 --batch-size 10 --dataset custom --lr-step 30000
